@@ -1,1 +1,9 @@
-Welcome to the track17-autumn wiki!
+
+
+* [Настраиваем инструменты разработки ](https://github.com/arhangeldim/track16/wiki/init)
+
+* [Сборка и валидация кода](https://github.com/arhangeldim/track16/wiki/project_build)
+
+* [Краткая инструкция по разработке через git](https://github.com/tehnotrack/track17-spring/wiki/git_how_to)
+
+
