@@ -3,6 +3,7 @@
 
 
 [Презентация на GitHub](https://raw.githubusercontent.com/darkwrat/track17-autumn/stuff/L3.pdf)
+[Скринкаст занятия на GitHub](https://raw.githubusercontent.com/darkwrat/track17-autumn/stuff/xxx.mp4)
 
 ##Задача "list"
 
