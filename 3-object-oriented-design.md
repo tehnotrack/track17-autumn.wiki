@@ -2,9 +2,9 @@
 
 
 
-[презентация в дропбокс](https://www.dropbox.com/s/3est4robugrhut5/3_java_ObjectOrientedDesign.pdf?dl=0)
+[Презентация на GitHub](https://raw.githubusercontent.com/darkwrat/track17-autumn/stuff/L3.pdf)
 
-#Задача "list"
+##Задача "list"
 
 1) Обновите свой репозиторий с апстрима по инструкции
 2) Создайте новую ветку в соответствии с инструкцией [ваш_гитхаб_аккаунт]-[название_задачи], где название задачи - list
